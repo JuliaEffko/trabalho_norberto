@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorteador</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1> Sorteador</h1>
+
+        <label>Digite nomes ou números (separados por vírgula):</label>
+        <input type="text" id="entrada" placeholder="Ex: Ana, João, Pedro ou 1-50">
+
+        <label>Tipo de sorteio:</label>
+        <select id="tipo">
+            <option value="nomes">Nomes</option>
+            <option value="numeros">Números</option>
+        </select>
+
+        <label>Deseja continuar? (S/N):</label>
+        <input type="text" id="resposta" maxlength="1">
+
+        <button onclick="sortear()">Sortear</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
